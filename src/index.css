@@ -1,0 +1,34 @@
+:root {
+  --amazon-blue: #131921;
+  --amazon-light-blue: #232f3e;
+  --amazon-yellow: #f0c14b;
+  --amazon-orange: #cd9042;
+  --amazon-background: #eaeded;
+  --amazon-text: #0f1111;
+  --amazon-link: #007185;
+  --amazon-link-hover: #c45500;
+  --amazon-border: #ddd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--amazon-background);
+  color: var(--amazon-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

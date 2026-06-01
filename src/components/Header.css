@@ -1,0 +1,155 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header__main {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  background-color: var(--amazon-blue);
+  padding: 0 20px;
+  gap: 15px;
+}
+
+.header__logo {
+  color: white;
+  font-weight: bold;
+  font-size: 24px;
+  padding: 5px 10px;
+  border: 1px solid transparent;
+}
+
+.header__logo:hover {
+  border: 1px solid white;
+}
+
+.header__search {
+  display: flex;
+  flex: 1;
+  height: 40px;
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: white;
+}
+
+.header__search:focus-within {
+  box-shadow: 0 0 0 3px #f3a847;
+}
+
+.header__searchCategory {
+  background-color: #f3f3f3;
+  border: none;
+  padding: 0 10px;
+  border-right: 1px solid #ddd;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.header__searchInput {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+.header__searchIconContainer {
+  background-color: #febd69;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  cursor: pointer;
+}
+
+.header__searchIconContainer:hover {
+  background-color: #f3a847;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.header__option {
+  display: flex;
+  flex-direction: column;
+  color: white;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.header__option:hover {
+  border: 1px solid white;
+}
+
+.header__optionLineOne {
+  font-size: 12px;
+}
+
+.header__optionLineTwo {
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.header__optionBasket {
+  display: flex;
+  align-items: flex-end;
+  color: white;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  gap: 5px;
+}
+
+.header__optionBasket:hover {
+  border: 1px solid white;
+}
+
+.header__basketIcon {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header__basketCount {
+  position: absolute;
+  top: -5px;
+  right: 12px;
+  color: #f08804;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Sub Nav Styling */
+.header__sub {
+  height: 39px;
+  background-color: var(--amazon-light-blue);
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.header__sub ul {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+  font-size: 14px;
+}
+
+.header__sub li {
+  padding: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.header__sub li:hover {
+  border: 1px solid white;
+}
