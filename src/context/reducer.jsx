@@ -1,5 +1,6 @@
 export const initialState = {
   basket: [],
+  searchTerm: "",
 };
 
 // Selector
